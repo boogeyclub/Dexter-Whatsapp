@@ -1,0 +1,28 @@
+.app-root { -fx-font-family: "Inter", "Segoe UI", sans-serif; -fx-background-color: #f5f7f8; }
+.sidebar { -fx-background-color: #101b1a; }
+.brand { -fx-padding: 2 2 12 2; -fx-alignment: center-left; }
+.brand-mark { -fx-min-width: 38; -fx-min-height: 38; -fx-max-width: 38; -fx-max-height: 38; -fx-background-radius: 12; -fx-background-color: #19a982; -fx-text-fill: white; -fx-font-size: 21; -fx-font-weight: bold; -fx-alignment: center; }
+.brand-name { -fx-text-fill: #f6fbf9; -fx-font-weight: bold; -fx-font-size: 14; }
+.brand-caption { -fx-text-fill: #7e9991; -fx-font-size: 9; -fx-letter-spacing: 1.1; }
+.section-heading { -fx-padding: 9 4 0 4; -fx-text-fill: #78918a; -fx-font-size: 10; -fx-font-weight: bold; }
+.section-heading .label { -fx-text-fill: #78918a; -fx-font-size: 10; -fx-font-weight: bold; }
+.session-list { -fx-background-color: transparent; -fx-control-inner-background: transparent; -fx-padding: 0; }
+.session-list .list-cell { -fx-background-color: transparent; -fx-padding: 11 9; -fx-background-radius: 10; }
+.session-list .list-cell:filled:hover { -fx-background-color: #1a2a27; }
+.session-list .list-cell:filled:selected { -fx-background-color: #203b34; }
+.account-avatar { -fx-min-width: 38; -fx-min-height: 38; -fx-max-width: 38; -fx-max-height: 38; -fx-background-radius: 19; -fx-background-color: #286453; -fx-text-fill: #dff8ee; -fx-font-weight: bold; -fx-alignment: center; }
+.account-name { -fx-text-fill: #ecf4f1; -fx-font-weight: bold; -fx-font-size: 13; }
+.account-state { -fx-text-fill: #8ca49d; -fx-font-size: 11; }
+.add-account-button { -fx-background-color: #1da77e; -fx-text-fill: white; -fx-font-size: 13; -fx-font-weight: bold; -fx-padding: 12; -fx-background-radius: 9; -fx-cursor: hand; }
+.add-account-button:hover { -fx-background-color: #26b98d; }
+.privacy-note { -fx-text-fill: #849a94; -fx-font-size: 11; -fx-line-spacing: 3; -fx-padding: 8 3 2 3; }
+.workspace { -fx-background-color: #f5f7f8; }
+.toolbar { -fx-background-color: #ffffff; -fx-border-color: transparent transparent #e9eded transparent; -fx-border-width: 0 0 1 0; }
+.nav-button { -fx-background-color: #f2f5f4; -fx-text-fill: #41534e; -fx-font-size: 18; -fx-min-width: 36; -fx-min-height: 34; -fx-background-radius: 8; }
+.nav-button:disabled { -fx-opacity: 0.45; }
+.connection-status { -fx-text-fill: #3b6a5b; -fx-font-size: 12; }
+.browser-area { -fx-background-color: #eef2f1; }
+.welcome-card { -fx-padding: 28; }
+.welcome-icon { -fx-min-width: 58; -fx-min-height: 58; -fx-max-width: 58; -fx-max-height: 58; -fx-background-color: #d9f4e9; -fx-background-radius: 20; -fx-text-fill: #15916b; -fx-font-size: 28; -fx-alignment: center; }
+.welcome-title { -fx-text-fill: #1b2a26; -fx-font-size: 25; -fx-font-weight: bold; }
+.welcome-subtitle { -fx-text-fill: #687a75; -fx-font-size: 14; -fx-text-alignment: center; -fx-alignment: center; }
